@@ -1,0 +1,57 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Файлы pytest
+.pytest_cache/
+.cache/
+*.log
+
+# Распространяемые файлы
+build/
+dist/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Файлы отчетов и данных (если не хотите их коммитить)
+*.csv
+!stats1.csv
+!stats2.csv
+
+# Редакторы и IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Файлы с секретами и локальными настройками
+.env
+.env.local
+config.local.py
+
+# Файлы покрытия тестов
+.coverage
+.coverage.*
+htmlcov/
+.coverage.xml
+
+# Файлы mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Файлы pytype
+.pytype/
